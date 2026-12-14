@@ -49,7 +49,6 @@ src_install(){
 	fperms 755 /opt/${PN}/libexec/QtWebEngineProcess
 
   # Remove the bundled libtiff so Viber falls back to the system one
-  rm "${ED}/opt/viber/lib/libtiff.so.5" || die
   rm "${ED}/opt/viber/plugins/imageformats/libqtiff.so" || die
 }
 
